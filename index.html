@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Профессия бренд-менеджер — рабочие тетради, как с репетитором</title>
+<meta name="description" content="Рабочие тетради для печати: за 4 недели от основ профессии бренд-менеджера до платформы бренда. Первая часть — 16 тетрадей, 3 990 ₽. Тетрадь №1 — бесплатно.">
+<style>
+
+  :root{
+    --paper:#f1ece1; --red:#a8121a; --red-deep:#7d0d13; --sheet:#fff;
+    --rule:rgba(168,18,26,.25);
+    --pad:44px;
+    --font:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--paper);color:var(--red);font-family:var(--font);font-weight:500;font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  :focus-visible{outline:2px solid var(--red);outline-offset:4px}
+  .skip{position:absolute;left:-9999px;top:8px;background:var(--red);color:var(--paper);padding:8px 14px;z-index:10}
+  .skip:focus{left:8px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* header */
+  header{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:24px var(--pad) 0;font-size:14px;letter-spacing:.02em}
+  header nav ul{display:flex;gap:28px;list-style:none}
+  header a{text-decoration:none}
+  header a:hover{text-decoration:underline}
+  .brandmark{font-weight:600}
+
+  /* justified manifesto, as in the reference */
+  .manifesto{padding:28px var(--pad) 0;font-size:clamp(19px,2.2vw,28px);line-height:1.38;text-align:justify;text-align-last:justify;hyphens:none}
+  .manifesto h1,.manifesto p{font:inherit;display:inline}
+  .label{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  section{position:relative;padding:0 var(--pad)}
+  .gap-s{height:56px}.gap-m{height:110px}.gap-l{height:180px}
+
+  /* scattered sheets */
+  .field{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;row-gap:0;padding:0 var(--pad)}
+  .sheet{background:var(--sheet);border:1px solid rgba(0,0,0,.06)}
+  .sheet img{width:100%}
+  figure figcaption{font-size:13px;margin-top:8px;letter-spacing:.02em}
+
+  /* buttons */
+  .actions{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
+  .btn{display:inline-block;background:var(--red);color:var(--paper);text-decoration:none;font-weight:600;font-size:17px;padding:15px 26px;border:0;cursor:pointer}
+  .btn:hover{background:var(--red-deep)}
+  .link{font-weight:600;text-underline-offset:4px}
+
+  .cols{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .para{font-size:18px;text-align:justify;hyphens:auto}
+  .rule{border-top:1px solid var(--rule)}
+
+  /* for whom / how */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+  .trio h3,.steps h3{font-size:18px;font-weight:600;margin-bottom:8px}
+  .num{font-size:13px;letter-spacing:.14em;margin-bottom:10px;display:block}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+
+  /* program */
+  .weeks{display:grid;grid-template-columns:repeat(2,1fr);gap:56px 48px}
+  .week h3{font-size:22px;font-weight:600;margin:6px 0 12px}
+  .week ol{list-style:none}
+  .week li{display:flex;gap:14px;padding:7px 0;border-top:1px solid var(--rule)}
+  .week li span:first-child{min-width:34px}
+  .week .result{font-size:15px;margin-top:12px}
+  .later{display:grid;grid-template-columns:repeat(2,1fr);gap:48px;font-size:16px}
+
+  /* price */
+  .price{font-size:clamp(56px,9vw,112px);font-weight:600;line-height:1;letter-spacing:-.02em}
+  .incl{list-style:none;font-size:17px}
+  .incl li{padding:9px 0;border-top:1px solid var(--rule)}
+  .pay-note{font-size:14px;margin-top:14px;display:none}
+  .pay-note.show{display:block}
+
+  /* faq */
+  details{border-top:1px solid var(--rule);padding:16px 0}
+  details:last-child{border-bottom:1px solid var(--rule)}
+  summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-weight:500}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:10px;max-width:760px}
+
+  footer{padding:60px var(--pad) 40px;font-size:14px}
+  footer .cols > *{margin-bottom:12px}
+  .todo{outline:1px dashed var(--red);outline-offset:3px}
+
+  /* tablet */
+  @media (max-width:1000px){
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .trio{grid-template-columns:1fr 1fr 1fr;gap:28px}
+  }
+  /* phone */
+  @media (max-width:720px){
+    :root{--pad:22px}
+    header{flex-direction:column;gap:12px}
+    header nav ul{gap:18px;flex-wrap:wrap}
+    .manifesto{text-align-last:auto;hyphens:auto}
+    .field{grid-template-columns:repeat(6,1fr);column-gap:14px;row-gap:40px}
+    .field figure{grid-column:1 / span 3 !important;margin-top:0 !important}
+    .field figure:nth-child(even){grid-column:4 / span 3 !important;margin-top:60px !important}
+    .field + .field{margin-top:40px !important}
+    .trio,.steps,.weeks,.later{grid-template-columns:1fr;gap:32px}
+    .gap-l{height:110px}.gap-m{height:72px}
+    .cols > *{grid-column:1 / -1 !important}
+    .btn{width:100%;text-align:center}
+    .incl{margin-top:32px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header>
+  <a class="brandmark" href="#top">Профессия бренд-менеджер</a>
+  <nav aria-label="Разделы">
+    <ul>
+      <li><a href="#how">Как устроено</a></li>
+      <li><a href="#program">Программа</a></li>
+      <li><a href="#price">Цена</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<div id="top" class="manifesto">
+  <h1>Профессия бренд-менеджер — как с репетитором, на практике.</h1>
+  <p>Рабочие тетради для печати. Вы выбираете реальный бренд, каждый день делаете задания и сверяетесь с чек-листом, как с учителем. За четыре недели — от основ профессии до платформы бренда, первой работы в портфолио.</p>
+</div>
+
+<div class="gap-s"></div>
+<section aria-label="Купить или попробовать">
+  <div class="actions">
+    <a class="btn" href="#price" data-pay>Купить первую часть — 3 990 ₽</a>
+    <a class="link" href="files/brand-manager-workbook-01-free.pdf" download>Скачать тетрадь №1 бесплатно (PDF, 17 страниц)</a>
+  </div>
+</section>
+
+<!-- scattered sheets, like the reference -->
+<div class="gap-m"></div>
+<div class="field" aria-hidden="false">
+  <figure class="sheet" style="grid-column:10 / span 3">
+    <img src="img/cover-03.jpg" width="1000" height="1414" alt="Обложка тетради №3 «Капитал бренда»">
+  </figure>
+</div>
+<div class="field" style="margin-top:-40px">
+  <figure style="grid-column:1 / span 2">
+    <div class="sheet"><img src="img/page-checklist.jpg" width="1000" height="1414" alt="Страница тетради: оценка бренда по Аакеру и чек-лист дня"></div>
+  </figure>
+</div>
+<div class="gap-m"></div>
+<div class="field">
+  <figure style="grid-column:4 / span 3">
+    <div class="sheet"><img src="img/page-pyramid.jpg" width="1000" height="1414" alt="Страница тетради №3: пирамида Келлера с таблицей блоков и примером"></div>
+    <figcaption>Тетрадь №3. Пирамида Келлера</figcaption>
+  </figure>
+  <figure style="grid-column:9 / span 2;align-self:end">
+    <div class="sheet"><img src="img/cover-14.jpg" width="1000" height="1414" alt="Обложка тетради №14 «Позиционирование»"></div>
+  </figure>
+</div>
+
+<div class="gap-l"></div>
+<section id="for" aria-labelledby="for-h">
+  <h2 id="for-h" class="label">Для кого</h2>
+  <div class="gap-s" style="height:28px"></div>
+  <div class="trio">
+    <div>
+      <h3>Хотите в профессию с нуля</h3>
+      <p>Поймёте, чем на самом деле занимается бренд-менеджер, и сделаете то, что он делает на работе, а не только прочитаете об этом.</p>
+    </div>
+    <div>
+      <h3>Уже в маркетинге или SMM</h3>
+      <p>Соберёте системное понимание бренда: исследования, аудитория, позиционирование, платформа. То, что отличает бренд-менеджера от исполнителя.</p>
+    </div>
+    <div>
+      <h3>Строите свой бизнес</h3>
+      <p>Проведёте все упражнения на собственном бренде и получите стратегию, по которой можно принимать решения о продукте, рекламе и соцсетях.</p>
+    </div>
+  </div>
+</section>
+
+<div class="gap-l"></div>
+<section id="how" aria-labelledby="how-h">
+  <h2 id="how-h" class="label">Как это устроено</h2>
+  <div class="gap-s" style="height:28px"></div>
+  <ol class="steps" style="list-style:none">
+    <li><span class="num">01</span><h3>Один бренд на весь курс</h3><p>Свой бизнес, кофейня у дома, любимая марка косметики. Все задания — на нём, поэтому к концу складывается цельная стратегия.</p></li>
+    <li><span class="num">02</span><h3>Четыре тетради в неделю</h3><p>Около часа на тетрадь: коротко теория, пример на известном бренде и задания с полями, чтобы писать от руки.</p></li>
+    <li><span class="num">03</span><h3>Чек-лист как у репетитора</h3><p>После каждого задания — критерии хорошего ответа и типичные ошибки. Вы сами проверяете себя так, как проверил бы преподаватель.</p></li>
+    <li><span class="num">04</span><h3>Работы в портфолио</h3><p>Рынок на одной странице, карта конкурентов, портрет аудитории, инсайт, позиционирование и платформа бренда.</p></li>
+  </ol>
+</section>
+
+<div class="gap-m"></div>
+<div class="field">
+  <figure style="grid-column:2 / span 3">
+    <div class="sheet"><img src="img/page-tests.jpg" width="1000" height="1414" alt="Страница тетради №14: таблица семи тестов позиционирования и инструкция концепт-теста"></div>
+    <figcaption>Задание: семь тестов позиционирования</figcaption>
+  </figure>
+  <figure style="grid-column:8 / span 3;margin-top:140px">
+    <div class="sheet"><img src="img/page-map.jpg" width="1000" height="1414" alt="Страница тетради №7: как выбрать оси и две карты позиционирования для заполнения"></div>
+    <figcaption>Тетрадь №7. Карта конкурентов</figcaption>
+  </figure>
+</div>
+
+<div class="gap-l"></div>
+<section id="program" aria-labelledby="program-h">
+  <h2 id="program-h" class="label">Программа первой части · 16 тетрадей · 4 недели</h2>
+  <div class="gap-s" style="height:28px"></div>
+  <div class="weeks">
+    <div class="week">
+      <span class="num">НЕДЕЛЯ 1</span><h3>Основы</h3>
+      <ol>
+        <li><span>№2</span><span>Бренд, продукт, компания</span></li>
+        <li><span>№3</span><span>Капитал бренда и пирамида Келлера</span></li>
+        <li><span>№4</span><span>Как растут бренды: законы Шарпа</span></li>
+        <li><span>№5</span><span>Неделя бренд-менеджера и время на творчество</span></li>
+      </ol>
+      <p class="result">Результат: карта бренда, аудит его силы, карта роста.</p>
+    </div>
+    <div class="week">
+      <span class="num">НЕДЕЛЯ 2</span><h3>Исследования</h3>
+      <ol>
+        <li><span>№6</span><span>Рынок за один вечер</span></li>
+        <li><span>№7</span><span>Анализ конкурентов</span></li>
+        <li><span>№8</span><span>Глубинные интервью</span></li>
+        <li><span>№9</span><span>Опросы и цифры, которым можно верить</span></li>
+      </ol>
+      <p class="result">Результат: рынок на одной странице, конкурентная карта, анкета.</p>
+    </div>
+    <div class="week">
+      <span class="num">НЕДЕЛЯ 3</span><h3>Аудитория</h3>
+      <ol>
+        <li><span>№10</span><span>Сегментация и портрет ЦА</span></li>
+        <li><span>№11</span><span>Jobs To Be Done</span></li>
+        <li><span>№12</span><span>Точки входа в категорию</span></li>
+        <li><span>№13</span><span>Инсайт: неочевидная правда</span></li>
+      </ol>
+      <p class="result">Результат: портрет сегмента, его «работа», главный инсайт.</p>
+    </div>
+    <div class="week">
+      <span class="num">НЕДЕЛЯ 4</span><h3>Стратегия</h3>
+      <ol>
+        <li><span>№14</span><span>Позиционирование</span></li>
+        <li><span>№15</span><span>ДНК и миссия бренда</span></li>
+        <li><span>№16</span><span>Призма Капферера и архетипы</span></li>
+        <li><span>№17</span><span>Платформа бренда</span></li>
+      </ol>
+      <p class="result">Результат: платформа бренда — первая работа в портфолио.</p>
+    </div>
+  </div>
+
+  <div class="gap-m"></div>
+  <p class="label">Дальше — по желанию</p>
+  <div class="gap-s" style="height:20px"></div>
+  <div class="later">
+    <p><b>Часть 2 · недели 5–8.</b> Креативное мышление, айдентика и эстетика, голос бренда и сторителлинг, соцсети, бренд в ответах нейросетей, работа с агентствами.</p>
+    <p><b>Часть 3 · недели 9–12.</b> Медиа и бюджет, запуск продукта и опыт клиента, метрики и дашборд бренда, ребрендинг, кейс для портфолио и подготовка к собеседованию.</p>
+  </div>
+  <p style="font-size:15px;margin-top:18px">Части 2 и 3 можно будет докупить после первой.</p>
+</section>
+
+<div class="gap-m"></div>
+<div class="field">
+  <figure style="grid-column:7 / span 2">
+    <div class="sheet"><img src="img/cover-17.jpg" width="1000" height="1414" alt="Обложка тетради №17 «Платформа бренда»"></div>
+  </figure>
+  <figure style="grid-column:10 / span 3;margin-top:90px">
+    <div class="sheet"><img src="img/page-platform.jpg" width="1000" height="1414" alt="Страница тетради №17: тест на людях и сценарий защиты платформы перед руководителем"></div>
+    <figcaption>Тетрадь №17. Защита платформы</figcaption>
+  </figure>
+</div>
+
+<div class="gap-l"></div>
+<section id="sources" aria-labelledby="sources-h">
+  <h2 id="sources-h" class="label">На чём основано</h2>
+  <div class="gap-s" style="height:24px"></div>
+  <p class="manifesto" style="padding:0">Исследования Kantar BrandZ 2026 и Interbrand 2025, законы роста брендов Института Эренберга-Басса, модели Келлера, Аакера и Капферера, позиционирование Райса и Траута, отличительные активы Дженни Романюк, Jobs To Be Done Клейтона Кристенсена, креативные техники Майкла Микалко и Скотта Беркуна, «Эстетический интеллект» Полин Браун, «ДНК бренда» Бориса Зарькова и Дмитрия Завражнова.</p>
+  <p style="font-size:15px;margin-top:18px">Идеи книг пересказаны своими словами и превращены в упражнения. Тетради не заменяют книги — в каждой есть список того, что почитать дальше.</p>
+</section>
+
+<div class="gap-l"></div>
+<section id="free" aria-labelledby="free-h">
+  <div class="cols">
+    <div style="grid-column:1 / span 5">
+      <h2 id="free-h" class="label">Начните бесплатно</h2>
+      <div class="gap-s" style="height:24px"></div>
+      <p style="font-size:clamp(22px,2.6vw,32px);line-height:1.3">Тетрадь №1 «Профессия бренд-менеджер за 7 дней» — 17 страниц: от «что такое бренд» до первой версии платформы.</p>
+      <div class="gap-s" style="height:28px"></div>
+      <a class="btn" href="files/brand-manager-workbook-01-free.pdf" download>Скачать PDF бесплатно</a>
+    </div>
+    <figure style="grid-column:9 / span 2;align-self:center">
+      <div class="sheet"><img src="img/cover-01.jpg" width="1000" height="1414" alt="Обложка бесплатной тетради №1 «Профессия бренд-менеджер за 7 дней»"></div>
+    </figure>
+  </div>
+</section>
+
+<div class="gap-l"></div>
+<section id="price" aria-labelledby="price-h">
+  <div class="rule"></div>
+  <div class="gap-s" style="height:40px"></div>
+  <div class="cols">
+    <div style="grid-column:1 / span 6">
+      <h2 id="price-h" class="label">Часть 1 · Фундамент</h2>
+      <div class="gap-s" style="height:16px"></div>
+      <p class="price">3 990 ₽</p>
+      <div class="gap-s" style="height:28px"></div>
+      <a class="btn" href="#price" data-pay>Купить первую часть</a>
+      <p class="pay-note" id="pay-note" role="status">Оплата откроется совсем скоро. Пока можно скачать бесплатную тетрадь №1.</p>
+    </div>
+    <ul class="incl" style="grid-column:8 / span 5">
+      <li>16 рабочих тетрадей, недели 1–4</li>
+      <li>113 страниц A4 в PDF</li>
+      <li>Чек-листы «как у репетитора» к каждому заданию</li>
+      <li>Файлы остаются у вас — печатайте для себя сколько нужно</li>
+      <li class="todo">[Как приходят тетради после оплаты — уточнить]</li>
+    </ul>
+  </div>
+</section>
+
+<div class="gap-l"></div>
+<section id="faq" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="label">Вопросы</h2>
+  <div class="gap-s" style="height:24px"></div>
+  <details><summary>Нужен ли опыт в маркетинге?</summary><p>Нет. Тетради начинаются с основ: что такое бренд и чем занимается бренд-менеджер. Если опыт есть, упражнения всё равно будут полезны: они собирают знания в систему.</p></details>
+  <details><summary>Сколько времени нужно?</summary><p>Около часа на тетрадь, четыре тетради в неделю. В некоторых тетрадях есть задания «в поле» — интервью или небольшой опрос, на них понадобится ещё вечер.</p></details>
+  <details><summary>На каком бренде заниматься?</summary><p>На любом, который можно купить или потрогать и у которого есть понятные конкуренты: ваш бизнес, кофейня у дома, бренд косметики, сервис доставки. Как выбрать — подробно в тетради №1.</p></details>
+  <details><summary>Обязательно печатать?</summary><p>Нет. Тетради сделаны для печати, но их можно заполнять на планшете в любом приложении для PDF.</p></details>
+  <details><summary>Кто-то проверяет мои задания?</summary><p>Нет, это самостоятельный формат. Вместо проверки в каждой тетради есть чек-лист с критериями хорошего ответа и типичными ошибками — по нему вы проверяете себя сами.</p></details>
+  <details><summary>Как я получу тетради?</summary><p class="todo">[Уточнить: ссылка на скачивание сразу после оплаты или письмо на почту.]</p></details>
+  <details><summary>Что с частями 2 и 3?</summary><p>Их можно будет докупить, если первая часть вам понравится. Темы — в разделе «Программа».</p></details>
+  <details><summary>Можно ли вернуть деньги?</summary><p class="todo">[Условия возврата — по публичной оферте. Добавить после её подготовки.]</p></details>
+</section>
+</main>
+
+<footer>
+  <div class="rule"></div>
+  <div class="gap-s" style="height:28px"></div>
+  <div class="cols">
+    <p style="grid-column:1 / span 5">Профессия бренд-менеджер · рабочие тетради</p>
+    <p style="grid-column:6 / span 4" class="todo">[Продавец: ФИО, ИНН, статус — самозанятый или ИП]</p>
+    <p style="grid-column:10 / span 3"><a href="offer.html">Публичная оферта</a><br><a href="privacy.html">Политика конфиденциальности</a><br><span class="todo">[Контакт: почта или Telegram]</span></p>
+  </div>
+</footer>
+
+<script>
+  // ===== Вставьте ссылку на оплату из Prodamus между кавычками =====
+  const PAYMENT_URL = "";
+
+  document.querySelectorAll('[data-pay]').forEach(btn => {
+    if (PAYMENT_URL) {
+      btn.href = PAYMENT_URL;
+    } else {
+      btn.addEventListener('click', () => document.getElementById('pay-note').classList.add('show'));
+    }
+  });
+</script>
+</body>
+</html>
